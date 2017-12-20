@@ -1,5 +1,0 @@
-* [Configuration](#configuration)
-* [min_players_online](#minimum-online-players)
-* [blip_display_type](#blip-display-type)
-* [alternative_blip_display_type](#alternative-blip-display-type)
-* [Permissions / God Players](#permissionsgod-players)
