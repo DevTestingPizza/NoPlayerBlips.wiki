@@ -1,4 +1,4 @@
-1. [Home](https://github.com/TomGrobbe/NoPlayerBlips/wiki/1.-Home)
+1. [Home](https://github.com/TomGrobbe/NoPlayerBlips/wiki/Home)
 2. [Installation](https://github.com/TomGrobbe/NoPlayerBlips/wiki/2.-Installation)
 3. [Configuration](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration)
     1. [Configuration](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#configuration)
