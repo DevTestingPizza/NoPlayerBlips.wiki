@@ -1,0 +1,8 @@
+1. [Home](https://github.com/TomGrobbe/NoPlayerBlips/wiki/1.-Home)
+2. [Installation](https://github.com/TomGrobbe/NoPlayerBlips/wiki/2.-Installation)
+3. [Configuration](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration)
+    1. [Configuration](#configuration)
+    2. [min_players_online](#minimum-online-players)
+    3. [blip_display_type](#blip-display-type)
+    4. [alternative_blip_display_type](#alternative-blip-display-type)
+    5. [Permissions / God Players](#permissionsgod-players)
