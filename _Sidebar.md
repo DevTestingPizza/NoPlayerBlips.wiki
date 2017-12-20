@@ -5,4 +5,5 @@
     2. [min_players_online](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#minimum-online-players)
     3. [blip_display_type](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#blip-display-type)
     4. [alternative_blip_display_type](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#alternative-blip-display-type)
-    5. [Permissions / God Players](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#permissionsgod-players)
+    5. [disable_pld_blips](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#disable-pld-blips)
+    6. [Permissions / God Players](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#permissionsgod-players)
