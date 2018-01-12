@@ -1,10 +1,17 @@
 # Welcome to the NoPlayerBlips wiki!
-### About & Features
-This resource allows you to disable player blips on your server, even with ScriptHook enabled.
+***Hide player blips and overhead player names!***
 
-- You can also "whitelist" certain players which will allow them to see the player blips even if it's disabled for other players. 
-- There's also an option which allows you to set the minimum amount of online players required before blips are turned off. 
-> **EXAMPLE:** If you set the minimum to 5, the blips will be visible as long as there's 4 or less players online. As soon as the 5th person joins the blips will be hidden (except for the "god" people, who have permission to see the blips anyway).
-- And last but not least, you can set the player blip display type. Lets say you _only_ want player blips to be hidden on the minimap but still be displayed in the pause menu map, then you can choose to do that by changing the configuration.
-You can setup this "display type" separately for regular players and the "god players".
+## Features
+#### Overhead Player Names
+- Hide overhead names of all players.
+- (Optional) enable overhead names if you are within x meters from another player.
+- (Optional) enable overhead names if there are less than x amount of players online.
+- (Optional) God permissions override this and you will still be able to see the overhead names, no matter what.
+#### Player Blips
+- Hide player blips on the minimap (radar) and/or the main map in the pause menu.
+- (Optional) Only hide player blips when there are more than x amount of players online.
+- (Optional) Don't hide the player blips from minimap and/or the main map if the player has the god permission.
+- (Experimental) You have an option to disable PLD generated blips. However this is still a bit buggy and if you enable this option, it will disable Player Blips on the main map and on the minimap, for both regular player **AND** players with the God permission. Regardless of any other settings. There's nothing I can do about this, it's caused by the way PLD is coded.
 
+## Configuration
+Checkout the installation/configuration pages using the sidebar on the right to go to the installation and configuration guides.
