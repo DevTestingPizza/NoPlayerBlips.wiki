@@ -6,4 +6,6 @@
     3. [blip_display_type](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#blip-display-type)
     4. [alternative_blip_display_type](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#alternative-blip-display-type)
     5. [disable_pld_blips](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#disable-pld-blips)
-    6. [Permissions / God Players](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#permissionsgod-players)
+    6. [disable_player_names](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#disable-overhead-player-names)
+    7. [disable_player_names_distance](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#overhead-player-names-proximity)
+    8. [Permissions / God Players](https://github.com/TomGrobbe/NoPlayerBlips/wiki/3.-Configuration#permissionsgod-players)
